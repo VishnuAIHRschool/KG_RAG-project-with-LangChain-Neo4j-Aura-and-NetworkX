@@ -1,0 +1,5 @@
+Vishnu is building VK AI HR Studio. VK AI HR Studio focuses on AI-powered HR automation, HR dashboards, employee lifecycle automation, and Gen AI learning.
+
+LangChain is used for building LLM applications. Neo4j is used as a graph database. NetworkX is used for local graph analysis and visualization.
+
+VK AI HR Studio helps HR leaders reduce manual work by using AI agents, workflow automation, and knowledge-based question answering.
